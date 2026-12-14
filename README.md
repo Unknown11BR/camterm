@@ -25,12 +25,13 @@ Requires Python 3.10+ (Termux ships 3.12). No third-party modules.
 ## install
 
 ```bash
-cd ~/camterm
+git clone https://github.com/Unknown11BR/camterm.git
+cd camterm
 bash install.sh
 camterm --list-countries
 ```
 
-Or run it in place:
+Or run it in place, no install:
 
 ```bash
 python camterm.py
