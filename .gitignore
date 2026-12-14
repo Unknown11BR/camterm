@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+camterm-out/
+thumbs/
+*.log
+.venv/
