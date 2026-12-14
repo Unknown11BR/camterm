@@ -22,7 +22,7 @@ block.
 
 Requires Python 3.10+ (Termux ships 3.12). No third-party modules.
 
-## install
+## instalação
 
 ```bash
 git clone https://github.com/Unknown11BR/camterm.git
@@ -31,19 +31,19 @@ bash install.sh
 camterm
 ```
 
-Or run it in place, no install:
+se quiser executar no python:
 
 ```bash
 python camterm.py
 ```
 
-## usage
+## executar facil
 
 The simple path — pick a country, get a clean list to paste:
 
-```bash
+``
 camterm
-```
+``
 
 Prints the country table, you type a code, it prints one `ip:port` per line on stdout and
 nothing else, so the list is pure. Progress stays on stderr. Add a page range inline if the
