@@ -1,4 +1,4 @@
-# camterm
+# brazukaCam
 
 insecam.org listing harvester for Termux. Python 3, stdlib only — nothing to pip install.
 
@@ -28,7 +28,7 @@ Requires Python 3.10+ (Termux ships 3.12). No third-party modules.
 git clone https://github.com/Unknown11BR/camterm.git
 cd camterm
 bash install.sh
-camterm --list-countries
+camterm
 ```
 
 Or run it in place, no install:
