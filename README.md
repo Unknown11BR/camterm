@@ -39,7 +39,7 @@ python camterm.py
 
 ## executar facil
 
-The simple path — pick a country, get a clean list to paste:
+lista de países:
 
 ``
 camterm
