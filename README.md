@@ -3,11 +3,9 @@
 insecam.org listing harvester for Termux. Python 3, stdlib only — nothing to pip install.
 
 ```
-████  ████   ███  █████ █   █ █   █  ███
-█   █ █   █ █   █    █  █   █ █  █  █   █
-████  ████  █████   █   █   █ ███   █████
-█   █ █  █  █   █  █    █   █ █  █  █   █
-████  █   █ █   █ █████  ███  █   █ █   █
+█▀▀▄ █▀▀▄ ▄▀▀▄ ▀▀▀█ █  █ █  █ ▄▀▀▄
+█▀▀▄ █▀▀▄ █▄▄█ ▄▀▀  █  █ █▀▀▄ █▄▄█
+▀▀▀▀ ▀  ▀ ▀  ▀ █▄▄▄ ▀▀▀▀ ▀  ▀ ▀  ▀
 ```
 
 Pick a country, get a paste-ready list of `ip:port`. Or crawl by flag, filter by port and
